@@ -20,14 +20,14 @@ Tambien se puede descargar como ZIP desde GitHub.
 
 ## Variables de entorno
 
-Este repositorio incluye los archivos `.env` reales porque es un proyecto academico para que los companeros puedan descargarlo y ejecutarlo directamente.
+Los archivos `.env` reales no se incluyen en el repositorio. Usa los archivos de ejemplo como plantilla:
 
-Archivos incluidos:
+```bash
+cp backend/.env.example backend/.env
+cp frontend/.env.example frontend/.env
+```
 
-- `backend/.env`
-- `frontend/.env`
-- `backend/.env.example`
-- `frontend/.env.example`
+Luego completa en tu entorno local las credenciales necesarias. No subas contrasenas, tokens ni claves reales al repositorio.
 
 ## Instalar y ejecutar
 
@@ -77,9 +77,9 @@ http://localhost:5173/
 
 - `backend/database/schema.sql`: estructura de base de datos.
 - `backend/database/seed.sql`: datos iniciales y usuarios de prueba.
-- `backend/.env`: configuracion real del backend para el curso.
-- `frontend/.env`: configuracion real del frontend para el curso.
+- `backend/.env.example`: plantilla de configuracion del backend.
+- `frontend/.env.example`: plantilla de configuracion del frontend.
 
 ## Nota
 
-No se suben `node_modules`, `frontend/dist` ni archivos de logs porque no son necesarios para ejecutar el proyecto. Se recrean con `npm install` y `npm run build` cuando corresponda.
+No se suben `node_modules`, `frontend/dist`, archivos `.env` reales ni archivos de logs porque no son necesarios para ejecutar el proyecto. Se recrean o configuran localmente cuando corresponda.
